@@ -1,10 +1,17 @@
-### Hi there 👋, I'm Sergio
+# Hi there, I'm Sergio
 
-I'm a software developer with a strong passion for **Data Visualization**, **eSports**, and **Motorsport Telemetry**. I love building tools that turn raw data (like UDP packets or web APIs) into actionable strategic insights.
+I'm a Software Engineering student at UPC (Barcelona), currently on an Erasmus exchange program at the University of Borås (Sweden). I specialize in building high-performance simulation tools and real-time telemetry pipelines. 
 
-* 🏎️ **Currently focused on:** Developing real-time telemetry dashboards and esports simulators.
-* 💻 **Tech Stack:** Python (Matplotlib, Pandas, NumPy), JavaScript.
-* 🎮 **Interests:** Formula 1, SimRacing, VCT (Valorant Esports), Data Analysis.
-* 📫 **How to reach me:** [@ssergio05](https://www.linkedin.com/feed/)
+**Targeting a Summer Placement / Internship in F1/Motorsport Software Engineering for 2027.**
 
-👇 *Check out my pinned repositories below to see my digital pit wall and tournament simulators!*
+My core focus is on bridging the gap between raw data streams (UDP packets, WebSockets, AWS APIs) and actionable strategic insights using low-latency code.
+
+### Tech Stack & Tools
+- **Languages:** C++ (C++17/20), Python, JavaScript.
+- **Build & Testing:** CMake, Google Test (GTest).
+- **Data & Telemetry:** Pandas, NumPy, Matplotlib, SignalR, FastF1.
+
+### Featured Work
+Check out my pinned repositories below, particularly my **F1 Strategy Simulator** (a C++ Monte Carlo engine with a Python live-telemetry pipeline) and my **UDP Telemetry Parser** for F1 sim-racing.
+
+**How to reach me:** [Sergio González Carazo](https://www.linkedin.com/in/sergio-gonz%C3%A1lez-carazo/) | [@ssergio05](https://github.com/ssergio05)
