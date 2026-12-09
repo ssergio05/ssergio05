@@ -1,17 +1,66 @@
-# Hi there, I'm Sergio
 
-I'm a Software Engineering student at UPC (Barcelona), currently on an Erasmus exchange program at the University of Borås (Sweden). I specialize in building high-performance simulation tools and real-time telemetry pipelines. 
+# Hi there, I'm Sergio! 👋
 
-**Targeting a Summer Placement / Internship in F1/Motorsport Software Engineering for 2027.**
+🎓 Computer Engineering student at [Universitat Politècnica de Catalunya](https://www.upc.edu/) (UPC).
 
-My core focus is on bridging the gap between raw data streams (UDP packets, WebSockets, AWS APIs) and actionable strategic insights using low-latency code.
+🌍 Currently completing an Erasmus exchange at the University of Borås, Sweden.
 
-### Tech Stack & Tools
-- **Languages:** C++ (C++17/20), Python, JavaScript.
-- **Build & Testing:** CMake, Google Test (GTest).
-- **Data & Telemetry:** Pandas, NumPy, Matplotlib, SignalR, FastF1.
+💻 Interested in software development, backend engineering, web applications, and data processing.
 
-### Featured Work
-Check out my pinned repositories below, particularly my **F1 Strategy Simulator** (a C++ Monte Carlo engine with a Python live-telemetry pipeline) and my **UDP Telemetry Parser** for F1 sim-racing.
+🚀 Currently looking for a **Software Engineering Internship starting February 2027**.
 
-**How to reach me:** [Sergio González Carazo](https://www.linkedin.com/in/sergio-gonz%C3%A1lez-carazo/) | [@ssergio05](https://github.com/ssergio05)
+---
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages**
+
+C++ · C · C# · Java · Python · JavaScript · TypeScript
+
+**Web & Application Development**
+
+React · .NET · ASP.NET Core · .NET MAUI · HTML · CSS
+
+**Databases**
+
+MySQL · PostgreSQL · MariaDB · SQL Server
+
+**Tools & Technologies**
+
+Git · GitHub · Docker · Linux · CMake
+
+**Data Processing & Visualization**
+
+Pandas · NumPy · Matplotlib · FastF1
+
+---
+
+## 🚀 Featured Projects
+
+### 🏎️ [Monte Carlo F1 Race Strategy Simulator](https://github.com/ssergio05/f1_strategy_sim)
+High-performance C++20 race strategy simulator using Monte Carlo methods and multithreading to evaluate pit-stop strategies and tyre performance.
+
+**Technologies:** C++20, Multithreading, CMake, Python.
+
+### 🎮 [VCT Tournament Simulator](https://github.com/ssergio05/VCT-Simulator)
+Interactive web application to simulate regional VCT tournament group stages, featuring dynamic standings and tie-breaker algorithms.
+
+**Technologies:** JavaScript, HTML, CSS, Node.js.
+
+### 📡 [Live F1 Telemetry Dashboard](https://github.com/ssergio05/Pit-Wall-F12018-game)
+Real-time telemetry dashboard that processes UDP packets from F1 simulation games and visualizes vehicle data and track positioning.
+
+**Technologies:** Python, UDP Sockets, Matplotlib.
+
+### 📊 [F1 Telemetry & Data Analysis Lab](https://github.com/ssergio05/f1-telemetry-lab)
+Data analysis project focused on processing historical Formula 1 telemetry, comparing driver performance, and visualizing race pace.
+
+**Technologies:** Python, Pandas, NumPy, FastF1.
+
+---
+
+## 📫 Contact
+
+- **LinkedIn:** [Sergio González Carazo](https://www.linkedin.com/in/sergio-gonzalez-carazo/)
+- **GitHub:** [@ssergio05](https://github.com/ssergio05)
+- **Email:** sergiogonca05@gmail.com
